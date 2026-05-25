@@ -13,7 +13,7 @@
   <div class="header-inner">
     <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="brand-link">
       <div class="brand-logo">
-        <img src="https://staging.fiohnetwork.org/wp-content/uploads/2026/03/Futue-In-Our-Hands-High-Def.png"
+        <img src="<?php echo esc_url( content_url( 'uploads/2026/03/Futue-In-Our-Hands-High-Def.png' ) ); ?>"
           alt="FIOH Logo"
           onerror="this.parentElement.style.display='none'"/>
       </div>

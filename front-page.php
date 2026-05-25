@@ -21,9 +21,9 @@
     </div>
     <div class="home-hero-image">
       <img
-        src="https://fiohnetwork.org/wp-content/uploads/2026/03/Photo4.jpeg"
+        src="<?php echo esc_url( content_url( 'uploads/2026/03/Photo4.jpeg' ) ); ?>"
         alt="Students in computer lab, Sierra Leone"
-        onerror="this.src='https://fiohnetwork.org/wp-content/uploads/2026/03/Photo4-300x225.jpeg'"
+        onerror="this.src='<?php echo esc_url( content_url( 'uploads/2026/03/Photo4-300x225.jpeg' ) ); ?>'"
       />
       <div class="home-hero-image-wash"></div>
       <div class="home-hero-quote">
@@ -53,7 +53,7 @@
 
         <div class="fc-image-wrap">
           <img class="fc-image" alt="" src=""
-            onerror="this.src='https://fiohnetwork.org/wp-content/uploads/2015/12/kenya-Grounds-at-center-640.jpeg'"/>
+            onerror="this.src='<?php echo esc_url( content_url( 'uploads/2015/12/kenya-Grounds-at-center-640.jpeg' ) ); ?>'"/>
           <div class="fc-badge"></div>
         </div>
 
@@ -151,7 +151,7 @@
 
         <div class="fade-up delay-1 home-partner-card">
           <div class="home-partner-img home-partner-img--sl">
-            <img src="https://staging.fiohnetwork.org/wp-content/uploads/2020/07/Farming-group-3.jpg"
+            <img src="<?php echo esc_url( content_url( 'uploads/2020/07/Farming-group-3.jpg' ) ); ?>"
               alt="Youth Leading The World Sierra Leone"
               onerror="this.src='https://placehold.co/600x400/b4dece/7dc4a4?text='" />
             <div class="home-partner-badge home-partner-badge--sl">Sierra Leone</div>
@@ -165,7 +165,7 @@
 
         <div class="fade-up delay-2 home-partner-card">
           <div class="home-partner-img home-partner-img--cameroon">
-            <img src="https://staging.fiohnetwork.org/wp-content/uploads/2026/05/seed-distribution-scaled.jpg"
+            <img src="<?php echo esc_url( content_url( 'uploads/2026/05/seed-distribution-scaled.jpg' ) ); ?>"
               alt="Integrated Agricultural Association Cameroon"
               onerror="this.src='https://placehold.co/600x400/b0cce0/6899b8?text='" />
             <div class="home-partner-badge home-partner-badge--cameroon">Cameroon</div>
@@ -179,7 +179,7 @@
 
         <div class="fade-up delay-3 home-partner-card">
           <div class="home-partner-img home-partner-img--india">
-            <img src="https://staging.fiohnetwork.org/wp-content/uploads/2026/05/Kids-football.png.webp"
+            <img src="<?php echo esc_url( content_url( 'uploads/2026/05/Kids-football.png.webp' ) ); ?>"
               alt="HEARTS Foundation India"
               onerror="this.src='https://placehold.co/600x400/f0c8b8/d4947c?text='" />
             <div class="home-partner-badge home-partner-badge--india">India</div>
@@ -193,7 +193,7 @@
 
         <div class="fade-up delay-4 home-partner-card">
           <div class="home-partner-img home-partner-img--cameroon">
-            <img src="https://staging.fiohnetwork.org/wp-content/uploads/2019/10/IMG-20190925-WA0032.jpg"
+            <img src="<?php echo esc_url( content_url( 'uploads/2019/10/IMG-20190925-WA0032.jpg' ) ); ?>"
               alt="CAMGEW Cameroon"
               onerror="this.src='https://placehold.co/600x400/b0cce0/6899b8?text=CAMGEW'" />
             <div class="home-partner-badge home-partner-badge--cameroon">Cameroon</div>
@@ -207,7 +207,7 @@
 
         <div class="fade-up delay-5 home-partner-card">
           <div class="home-partner-img home-partner-img--cameroon">
-            <img src="https://staging.fiohnetwork.org/wp-content/uploads/2026/03/Distribution-of-mattresses.webp"
+            <img src="<?php echo esc_url( content_url( 'uploads/2026/03/Distribution-of-mattresses.webp' ) ); ?>"
               alt="SHUMAS Cameroon"
               onerror="this.src='https://placehold.co/600x400/b0cce0/6899b8?text=SHUMAS'" />
             <div class="home-partner-badge home-partner-badge--cameroon">Cameroon</div>
@@ -221,7 +221,7 @@
 
         <div class="fade-up delay-6 home-partner-card">
           <div class="home-partner-img home-partner-img--pakistan">
-            <img src="https://staging.fiohnetwork.org/wp-content/uploads/2026/05/chat.jpg"
+            <img src="<?php echo esc_url( content_url( 'uploads/2026/05/chat.jpg' ) ); ?>"
               alt="PVDP community project, Pakistan"
               onerror="this.src='https://placehold.co/600x400/c4a890/8a6850?text='" />
             <div class="home-partner-badge home-partner-badge--pakistan">Pakistan</div>
@@ -286,7 +286,7 @@
       <div class="grid-2col">
         <div class="fade-up founder-card">
           <div class="founder-logo">
-            <img src="https://staging.fiohnetwork.org/wp-content/uploads/2026/03/Futue-In-Our-Hands-High-Def.png"
+            <img src="<?php echo esc_url( content_url( 'uploads/2026/03/Futue-In-Our-Hands-High-Def.png' ) ); ?>"
               alt="Future In Our Hands logo"
               onerror="this.parentElement.style.display='none'"/>
           </div>
@@ -318,14 +318,14 @@
       <div>
         <div class="donate-card">
           <div class="donate-card-label">Donate Online</div>
-          <a href="https://www.paypal.com/gb/fundraiser/charity/4967848" target="_blank" rel="noopener" class="donate-paypal-btn">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="#009cde"><path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.59 3.025-2.613 6.148-8.033 6.148H9.37l-1.087 6.9h3.164l.62-3.944c.07-.443.463-.77.912-.77h1.847c3.697 0 6.21-1.478 7.006-5.737.24-1.282.095-2.338-.61-3.31z"/></svg>
-            Donate via PayPal Giving Fund
-          </a>
-          <p class="donate-paypal-fineprint">PayPal covers all transaction fees — 100% of your donation reaches FIOH.</p>
+          <span class="donate-paypal-btn donate-paypal-btn--soon" aria-disabled="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            Donate via JustGiving &mdash; Coming Soon
+          </span>
+          <p class="donate-paypal-fineprint">JustGiving online donations are launching shortly. In the meantime, please use the donation form below or get in touch directly.</p>
         </div>
         <div class="donate-secondary-links">
-          <a href="https://staging.fiohnetwork.org/wp-content/uploads/2026/05/donation-form.pdf" target="_blank">Download donation form →</a>
+          <a href="<?php echo esc_url( content_url( 'uploads/2026/05/donation-form.pdf' ) ); ?>" target="_blank">Download donation form →</a>
           <a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>" class="muted">Contact us</a>
         </div>
       </div>

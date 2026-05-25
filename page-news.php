@@ -40,6 +40,12 @@
     <button class="filter-btn" data-filter="water"      onclick="setFilter('topic','water',this)">Water</button>
     <button class="filter-btn" data-filter="climate"    onclick="setFilter('topic','climate',this)">Climate</button>
     <button class="filter-btn" data-filter="gender"     onclick="setFilter('topic','gender',this)">Gender</button>
+
+    <div class="filter-separator"></div>
+
+    <span class="filter-label">Archive</span>
+
+    <button class="filter-btn" data-filter="archived" onclick="setFilter('archive','archived',this)">Archived posts</button>
   </div>
 </section>
 

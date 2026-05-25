@@ -67,7 +67,7 @@ function fioh_assets() {
             'partner'    => 'Community Development Kenya',
             'headline'   => 'Borehole for Mama Magdaline Primary School',
             'story'      => '450 children and their teachers walk over 3km daily to fetch water — losing hours of learning and putting girls especially at risk. With your support, our partners on the ground will install a community borehole, bringing safe drinking water and giving every child the chance to attend full school days.',
-            'image'      => 'https://fiohnetwork.org/wp-content/uploads/2016/11/Donated-water-tank-Mama-Magdaline-Primary-schoolX.jpg',
+            'image'      => content_url( 'uploads/2016/11/Donated-water-tank-Mama-Magdaline-Primary-schoolX.jpg' ),
             'raised'     => 2840,
             'target'     => 4500,
             'currency'   => '£',

@@ -6,7 +6,13 @@
 $content    = get_the_content();
 $word_count = str_word_count( strip_tags( $content ) );
 $read_time  = max( 1, round( $word_count / 200 ) );
-$cats       = get_the_category();
+$all_cats   = get_the_category();
+// Exclude the Archive/Archived category from country displays + related-posts query.
+$cats = array_values( array_filter( $all_cats, function ( $c ) {
+    $n = strtolower( $c->name );
+    return $n !== 'archive' && $n !== 'archived';
+} ) );
+$cat_ids_no_archive = wp_list_pluck( $cats, 'term_id' );
 $tags       = get_the_tags();
 $thumb_url  = get_the_post_thumbnail_url( null, 'full' ) ?: '';
 $share_url  = urlencode( get_permalink() );
@@ -97,7 +103,7 @@ $share_title = urlencode( get_the_title() );
           'post_type'      => 'post',
           'posts_per_page' => 2,
           'post__not_in'   => [ get_the_ID() ],
-          'category__in'   => wp_get_post_categories( get_the_ID() ),
+          'category__in'   => ! empty( $cat_ids_no_archive ) ? $cat_ids_no_archive : wp_get_post_categories( get_the_ID() ),
           'orderby'        => 'date',
           'order'          => 'DESC',
       ] );

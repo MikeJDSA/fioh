@@ -21,7 +21,7 @@
     <div class="panels" id="panels">
 
       <div class="panel active" data-region="#5aad8a"
-        style="background-image: url('https://staging.fiohnetwork.org/wp-content/uploads/2026/05/Photo2-scaled.jpg');">
+        style="background-image: url('<?php echo esc_url( content_url( 'uploads/2026/05/Photo2-scaled.jpg' ) ); ?>');">
         <div class="panel-badge">Sierra Leone</div>
         <div class="panel-collapsed-title">YLTW</div>
         <div class="panel-content">
@@ -38,7 +38,7 @@
       </div>
 
       <div class="panel" data-region="#5aad8a"
-        style="background-image: url('https://staging.fiohnetwork.org/wp-content/uploads/2026/05/seed-distribution-scaled.jpg');">
+        style="background-image: url('<?php echo esc_url( content_url( 'uploads/2026/05/seed-distribution-scaled.jpg' ) ); ?>');">
         <div class="panel-badge">Cameroon</div>
         <div class="panel-collapsed-title">IAA</div>
         <div class="panel-content">
@@ -55,7 +55,7 @@
       </div>
 
       <div class="panel" data-region="#d4806a"
-        style="background-image: url('https://staging.fiohnetwork.org/wp-content/uploads/2026/05/Kids-football.png.webp');">
+        style="background-image: url('<?php echo esc_url( content_url( 'uploads/2026/05/Kids-football.png.webp' ) ); ?>');">
         <div class="panel-badge">India</div>
         <div class="panel-collapsed-title">HEARTS</div>
         <div class="panel-content">
@@ -89,7 +89,7 @@
       </div>
 
       <div class="panel" data-region="#7a9a50"
-        style="background-image: url('https://staging.fiohnetwork.org/wp-content/uploads/2026/05/PHOTO-2026-02-28-18-42-15-1.jpg');">
+        style="background-image: url('<?php echo esc_url( content_url( 'uploads/2026/05/PHOTO-2026-02-28-18-42-15-1.jpg' ) ); ?>');">
         <div class="panel-badge">Malawi</div>
         <div class="panel-collapsed-title">Lasallian</div>
         <div class="panel-content">
@@ -106,7 +106,7 @@
       </div>
 
       <div class="panel" data-region="#d4806a"
-        style="background-image: url('https://staging.fiohnetwork.org/wp-content/uploads/2026/05/twnt.jpg');">
+        style="background-image: url('<?php echo esc_url( content_url( 'uploads/2026/05/twnt.jpg' ) ); ?>');">
         <div class="panel-badge">Pakistan</div>
         <div class="panel-collapsed-title">PVDP</div>
         <div class="panel-content">
@@ -123,7 +123,7 @@
       </div>
 
       <div class="panel" data-region="#5aad8a"
-        style="background-image: url('https://staging.fiohnetwork.org/wp-content/uploads/2022/07/Distribution-of-mattresses.jpg'); background-position: left center;">
+        style="background-image: url('<?php echo esc_url( content_url( 'uploads/2022/07/Distribution-of-mattresses.jpg' ) ); ?>'); background-position: left center;">
         <div class="panel-badge">Cameroon</div>
         <div class="panel-collapsed-title">SHUMAS</div>
         <div class="panel-content">
@@ -154,7 +154,7 @@
       <div class="network-card">
         <div class="network-stat-wrap">
           <span class="network-stat-estimated">estimated</span>
-          <div class="network-stat">95%</div>
+          <div class="network-stat">96%</div>
         </div>
         <div class="network-stat-label">of donations reach the field</div>
         <div class="network-rule"></div>

@@ -28,7 +28,7 @@ if ( $is_warm ) {
       <div>
         <div class="footer-brand<?php echo $is_dark ? ' footer-brand--news' : ''; ?>">
           <div class="footer-brand-logo">
-            <img src="https://staging.fiohnetwork.org/wp-content/uploads/2026/03/Futue-In-Our-Hands-High-Def.png"
+            <img src="<?php echo esc_url( content_url( 'uploads/2026/03/Futue-In-Our-Hands-High-Def.png' ) ); ?>"
               alt="FIOH"
               onerror="this.parentElement.style.display='none'"/>
           </div>
@@ -47,7 +47,7 @@ if ( $is_warm ) {
             </a>
           </div>
         <?php elseif ( $is_dark ) : ?>
-          <p class="footer-tagline footer-tagline--news">Connecting UK donors with grassroots education and development partners across five countries since 2005.</p>
+          <p class="footer-tagline footer-tagline--news">Connecting UK donors with grassroots education and development partners across five countries since 1995.</p>
           <p class="footer-address">FIOH Fund, 11 Orchard Grove, Swindon SN2 7QR, UK<br>Registered Charity</p>
         <?php else : ?>
           <p class="footer-tagline">A network of grassroots partners working across five countries to channel UK donations directly to local change-makers.</p>

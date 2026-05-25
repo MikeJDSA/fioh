@@ -902,6 +902,12 @@ input::placeholder { color: rgba(255, 255, 255, 0.55); }
   width: 100%;
   margin-bottom: 14px;
 }
+.donate-paypal-btn--soon {
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.78);
+  cursor: not-allowed;
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+}
 .donate-paypal-fineprint {
   font-size: 11px;
   color: rgba(255, 255, 255, 0.6);
@@ -1489,6 +1495,7 @@ input::placeholder { color: rgba(255, 255, 255, 0.55); }
 .alloc-1 { background: var(--c-accent-dark); }
 .alloc-2 { background: #af937e; }
 .alloc-3 { background: #b8b3a8; }
+.alloc-4 { background: #c8a98b; }
 
 .alloc-bar:hover .alloc-segment,
 .alloc-bar:focus-within .alloc-segment {
@@ -1517,6 +1524,7 @@ input::placeholder { color: rgba(255, 255, 255, 0.55); }
 .alloc-key .swatch.alloc-1 { background: var(--c-accent-dark); }
 .alloc-key .swatch.alloc-2 { background: #af937e; }
 .alloc-key .swatch.alloc-3 { background: #b8b3a8; }
+.alloc-key .swatch.alloc-4 { background: #c8a98b; }
 
 .region-bar {
   margin-bottom: 22px;

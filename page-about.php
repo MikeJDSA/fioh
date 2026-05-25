@@ -61,9 +61,9 @@
 
         <div class="fade-up centre-image-wrap">
           <div class="centre-image">
-            <img src="https://fiohnetwork.org/wp-content/uploads/2026/05/164037-scaled.jpg"
+            <img src="<?php echo esc_url( content_url( 'uploads/2026/05/164037-scaled.jpg' ) ); ?>"
                  alt="FIOH partner community"
-                 onerror="this.src='https://fiohnetwork.org/wp-content/uploads/2026/03/Photo4-300x225.jpeg'"/>
+                 onerror="this.src='<?php echo esc_url( content_url( 'uploads/2026/03/Photo4-300x225.jpeg' ) ); ?>'"/>
           </div>
           <a href="<?php echo esc_url( home_url( '/partners/' ) ); ?>" class="centre-image-cta">
             View Our Partners →
@@ -94,7 +94,7 @@
               <div class="pillar-icon">💡</div>
               <div>
                 <h3>Lean &amp; Transparent</h3>
-                <p>Volunteer-run by trustees with minimal overheads to ensure that 95% of your donations reach the field. UK Charity Commission registered.</p>
+                <p>Volunteer-run by trustees with minimal overheads to ensure that 96% of your donations reach the field. UK Charity Commission registered.</p>
               </div>
             </div>
           </div>
@@ -117,7 +117,7 @@
         </div>
         <div class="stat-card fade-up delay-2">
           <div class="stat-icon">📅</div>
-          <div class="stat-value">6</div>
+          <div class="stat-value">5</div>
           <div class="stat-card-label">Partner Countries</div>
           <div class="underline-bar"></div>
         </div>
@@ -145,7 +145,7 @@
           <p>In 1995, a small group of UK supporters carried that ethos forward, registering FIOH as a UK charity. From these humble beginnings, networking has been our priority. Our principles and ethos are clear: don't impose; partner. Don't replace local leadership; help resource it. Don't run programmes from the UK; trust the people doing the work.</p>
           <p>Our first partnership was in Sierra Leone, where FIOH Sierra Leone was nurtured rebuilding community life after the civil war. From there, the network grew slowly — by solid relationships and through first-person contact: Cameroon in 1997 (SHUMAS), GLORES (2008–2024), CAMGEW (2011), IAA (2020), PVDP (1999), YLTW (2021), HEARTS (2010), and most recently Malawi.</p>
           <p>Each partner was chosen the same way: through years of contact, trust-building, and watching their work in action first hand. We never run programmes ourselves — only ever assisting, getting our hands dirty alongside the people doing the work. Our first involvement was back in 1997 when members of the charity went overseas to assist SHUMAS on the Plant a Tree in Africa Project. We channel funds, share governance support, and amplify their stories — and we measure success by the depth of relationship, not the size of budget.</p>
-          <p>Today, FIOH operates entirely with volunteer trustees and the smallest possible administrative footprint. Over <b>95%</b> of every pound donated reaches the partner organisations and the communities they serve. That principle has not changed in over thirty years — and it will not change.</p>
+          <p>Today, FIOH operates entirely with volunteer trustees and the smallest possible administrative footprint. Over <b>96%</b> of every pound donated reaches the partner organisations and the communities they serve. That principle has not changed in over thirty years — and it will not change.</p>
         </div>
 
         <div class="fade-up delay-1 timeline">
@@ -181,7 +181,7 @@
           </div>
           <div class="timeline-item">
             <div class="timeline-year">2026</div>
-            <h4>Six countries, one mission</h4>
+            <h4>Five countries, one mission</h4>
             <p>The network now spans Sierra Leone, Cameroon, India, Malawi and Pakistan. Countless lives reached annually.</p>
           </div>
         </div>

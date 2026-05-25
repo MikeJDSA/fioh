@@ -15,7 +15,7 @@
       </h1>
       <div class="hero-anim hero-anim-3 page-hero-rule"></div>
       <p class="hero-anim hero-anim-3 page-hero-lede">
-        From classroom kits in Sierra Leone to disaster relief in Pakistan — here is what FIOH and its partner organisations have built together, where the money goes, and the projects that defined the journey.
+        From building schools from scratch in Sierra Leone to climate disaster relief in Pakistan &mdash; here is what FIOH and its partner organisations have built together, where your money goes, and the projects that defined the journey.
       </p>
     </div>
   </section>
@@ -39,11 +39,11 @@
             <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
           <h3>Public Health</h3>
-          <p>Community-led awareness campaigns countering misinformation around Monkeypox, HIV/AIDS, Ebola, Covid and maternal health.</p>
+          <p>Community-led awareness campaigns countering misinformation and negative stereotypes around Monkeypox, HIV/AIDS, Covid, Ebola and maternal health.</p>
           <ul class="programme-outputs">
-            <li><b>4,000+</b> people reached annually through awareness sessions</li>
-            <li><b>6</b> partner clinics supplied with training &amp; resources</li>
-            <li><b>3</b> health-emergency responses funded</li>
+            <li><b>3 generations</b> of people reached through awareness and education campaigns</li>
+            <li><b>National Disabled Treatment Centre</b> built and resourced</li>
+            <li><b>7</b> health-emergency responses funded</li>
           </ul>
         </div>
         <div class="programme-card fade-up delay-1">
@@ -51,11 +51,11 @@
             <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
           </div>
           <h3>Education</h3>
-          <p>Nursery schools, scholarships, computer rooms and vocational training — building learning infrastructure where state provision is absent.</p>
+          <p>Nursery schools, scholarships, computer rooms and vocational training &mdash; building and supporting learning infrastructure where state provision is absent.</p>
           <ul class="programme-outputs">
-            <li><b>2,400+</b> children supported in school annually</li>
-            <li><b>140</b> girls' scholarships funded since 2010</li>
-            <li><b>3</b> nursery schools constructed</li>
+            <li><b>2,000+</b> children supported in school annually</li>
+            <li><b>5</b> schools built, with dozens of others funded and supported</li>
+            <li><b>5</b> computer rooms in the last year</li>
           </ul>
         </div>
         <div class="programme-card fade-up delay-2">
@@ -63,9 +63,9 @@
             <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M5 9c0-4 3-7 7-7s7 3 7 7"/><path d="M5 16c0 4 3 6 7 6s7-2 7-6"/></svg>
           </div>
           <h3>Sustainable Agriculture</h3>
-          <p>Tree nurseries, school gardens, climate-resilient farming, and reforestation — building soil and food security through partner-led techniques.</p>
+          <p>Vast indigenous tree nurseries, organic school gardens, climate-resilient farming and reforestation &mdash; building soil and food security through partner-led initiatives.</p>
           <ul class="programme-outputs">
-            <li><b>15,000+</b> tree seedlings planted</li>
+            <li><b>2,000,000+</b> tree seedlings planted</li>
             <li><b>80+</b> smallholder farmers trained</li>
             <li><b>12</b> school gardens producing food</li>
           </ul>
@@ -75,11 +75,11 @@
             <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2c4 5 7 9 7 13a7 7 0 0 1-14 0c0-4 3-8 7-13z"/></svg>
           </div>
           <h3>Water &amp; Sanitation</h3>
-          <p>Boreholes, rainwater harvesting, hand-washing stations and sanitation blocks — closing the daily water gap that keeps children out of school.</p>
+          <p>Boreholes, rainwater harvesting, hand-washing stations and sanitation blocks &mdash; closing the daily water gap that keeps children out of school.</p>
           <ul class="programme-outputs">
-            <li><b>18</b> boreholes &amp; water systems installed</li>
+            <li><b>20+</b> boreholes &amp; water systems installed</li>
             <li><b>500+</b> families with new clean-water access</li>
-            <li><b>7</b> schools with sanitation infrastructure</li>
+            <li><b>5</b> schools equipped with clean water and toilets</li>
           </ul>
         </div>
       </div>
@@ -96,23 +96,23 @@
       </div>
       <div class="outputs-grid">
         <div class="output-card fade-up">
-          <div class="output-num"><span class="counter" data-target="18">0</span></div>
-          <div class="output-label">Boreholes &amp;<br>water systems installed</div>
+          <div class="output-num"><span class="counter" data-target="3">0</span></div>
+          <div class="output-label">Generations of people with<br>improved medical info &amp; access</div>
           <div class="output-bar"></div>
         </div>
         <div class="output-card fade-up delay-1">
-          <div class="output-num"><span class="counter" data-target="2400">0</span><span class="suffix">+</span></div>
+          <div class="output-num"><span class="counter" data-target="2000">0</span><span class="suffix">+</span></div>
           <div class="output-label">Children supported<br>in school annually</div>
           <div class="output-bar"></div>
         </div>
         <div class="output-card fade-up delay-2">
-          <div class="output-num"><span class="counter" data-target="4">0</span></div>
-          <div class="output-label">Major disaster-relief<br>responses delivered</div>
+          <div class="output-num"><span class="counter" data-target="2000000">0</span><span class="suffix">+</span></div>
+          <div class="output-label">Trees planted<br>across Africa</div>
           <div class="output-bar"></div>
         </div>
         <div class="output-card fade-up delay-3">
-          <div class="output-num"><span class="counter" data-target="15000">0</span><span class="suffix">+</span></div>
-          <div class="output-label">Tree seedlings<br>planted across Africa</div>
+          <div class="output-num"><span class="counter" data-target="500">0</span><span class="suffix">+</span></div>
+          <div class="output-label">Families with new<br>clean-water access</div>
           <div class="output-bar"></div>
         </div>
       </div>
@@ -125,78 +125,85 @@
       <div class="fade-up pillars-heading-wrap">
         <div class="section-label page-hero-eyebrow">Financial Transparency</div>
         <h2 class="pillars-heading">Where the money goes</h2>
-        <p class="people-lede heading-lede-spaced">FIOH operates with volunteer trustees and minimal overhead. Almost every pound donated reaches a partner organisation in the field.</p>
+        <p class="people-lede heading-lede-spaced">FIOH operates with volunteer trustees and minimal overheads. Almost every pound donated reaches a partner organisation in the field.</p>
       </div>
 
       <div class="finance-block fade-up delay-1">
         <div>
           <h3 class="finance-col-heading">Lifetime allocation of donations</h3>
-          <p class="finance-col-note">From £500,000+ channelled since 1995.</p>
+          <p class="finance-col-note">From &pound;500,000+ channelled since 1995.</p>
           <div class="alloc-bar" id="alloc-bar">
-            <div class="alloc-segment alloc-1" data-target="95" tabindex="0"
-              aria-label="Partner programmes — 95% of lifetime donations">
-              <div class="pct"><span class="counter-pct" data-target="95">0</span>%</div>
+            <div class="alloc-segment alloc-1" data-target="96" tabindex="0"
+              aria-label="Partner programmes — 96% of lifetime donations">
+              <div class="pct"><span class="counter-pct" data-target="96">0</span>%</div>
               <div class="lbl">Partner programmes</div>
             </div>
-            <div class="alloc-segment alloc-2" data-target="3" tabindex="0"
-              aria-label="Governance — 3% of lifetime donations">
-              <div class="pct"><span class="counter-pct" data-target="3">0</span>%</div>
+            <div class="alloc-segment alloc-4" data-target="2" tabindex="0"
+              aria-label="International transfers — 2% of lifetime donations">
+              <div class="pct"><span class="counter-pct" data-target="2">0</span>%</div>
+              <div class="lbl">Intl transfers</div>
+            </div>
+            <div class="alloc-segment alloc-2" data-target="1" tabindex="0"
+              aria-label="Governance — 1% of lifetime donations">
+              <div class="pct"><span class="counter-pct" data-target="1">0</span>%</div>
               <div class="lbl">Governance</div>
             </div>
-            <div class="alloc-segment alloc-3" data-target="2" tabindex="0"
-              aria-label="Fundraising and comms — 2% of lifetime donations">
-              <div class="pct"><span class="counter-pct" data-target="2">0</span>%</div>
-              <div class="lbl">Comms</div>
+            <div class="alloc-segment alloc-3" data-target="1" tabindex="0"
+              aria-label="Fundraising — 1% of lifetime donations">
+              <div class="pct"><span class="counter-pct" data-target="1">0</span>%</div>
+              <div class="lbl">Fundraising</div>
             </div>
             <div class="alloc-marker" aria-hidden="true"></div>
           </div>
           <div class="alloc-key">
-            <span><span class="swatch alloc-1"></span>Partner programmes (95%)</span>
-            <span><span class="swatch alloc-2"></span>Governance (3%)</span>
-            <span><span class="swatch alloc-3"></span>Fundraising &amp; comms (2%)</span>
+            <span><span class="swatch alloc-1"></span>Partner programmes (96%)</span>
+            <span><span class="swatch alloc-4"></span>International transfers (2%)</span>
+            <span><span class="swatch alloc-2"></span>Governance (1%)</span>
+            <span><span class="swatch alloc-3"></span>Fundraising (1%)</span>
           </div>
         </div>
 
         <div>
-          <h3 class="finance-col-heading spaced">By region</h3>
-          <div class="region-bar fade-up delay-1" tabindex="0" data-marker-pos="37"
-            aria-label="West and Central Africa — 185 thousand pounds, 37% of donations">
+          <h3 class="finance-col-heading spaced">By region &mdash; last year</h3>
+          <p class="finance-col-note">Total donated last year: &pound;7,531.</p>
+          <div class="region-bar fade-up delay-1" tabindex="0" data-marker-pos="50"
+            aria-label="West and Central Africa — 3,821 pounds, 50% of donations last year">
             <div class="region-bar-head">
-              <span><b>West &amp; Central Africa</b> · Sierra Leone, Cameroon</span>
-              <span class="amt">~£<span class="counter-amt" data-target="185">0</span>k · <span class="counter-pct" data-target="37">0</span>%</span>
+              <span><b>West &amp; Central Africa</b> &middot; Sierra Leone, Cameroon</span>
+              <span class="amt">&pound;<span class="counter-amt" data-target="3821">0</span> &middot; <span class="counter-pct" data-target="50">0</span>%</span>
             </div>
-            <div class="region-bar-track"><div class="region-bar-fill region-bar-fill--sage" data-target="37"></div></div>
+            <div class="region-bar-track"><div class="region-bar-fill region-bar-fill--sage" data-target="50"></div></div>
           </div>
-          <div class="region-bar fade-up delay-2" tabindex="0" data-marker-pos="33"
-            aria-label="South Asia — 165 thousand pounds, 33% of donations">
+          <div class="region-bar fade-up delay-2" tabindex="0" data-marker-pos="36"
+            aria-label="South Asia — 2,709 pounds, 36% of donations last year">
             <div class="region-bar-head">
-              <span><b>South Asia</b> · India, Pakistan</span>
-              <span class="amt">~£<span class="counter-amt" data-target="165">0</span>k · <span class="counter-pct" data-target="33">0</span>%</span>
+              <span><b>South Asia</b> &middot; India, Pakistan</span>
+              <span class="amt">&pound;<span class="counter-amt" data-target="2709">0</span> &middot; <span class="counter-pct" data-target="36">0</span>%</span>
             </div>
-            <div class="region-bar-track"><div class="region-bar-fill region-bar-fill--coral" data-target="33"></div></div>
+            <div class="region-bar-track"><div class="region-bar-fill region-bar-fill--coral" data-target="36"></div></div>
           </div>
-          <div class="region-bar fade-up delay-3" tabindex="0" data-marker-pos="18"
-            aria-label="East Africa — 90 thousand pounds, 18% of donations">
+          <div class="region-bar fade-up delay-3" tabindex="0" data-marker-pos="7"
+            aria-label="East Africa — 500 pounds, 7% of donations last year">
             <div class="region-bar-head">
-              <span><b>East Africa</b> · Kenya, Malawi</span>
-              <span class="amt">~£<span class="counter-amt" data-target="90">0</span>k · <span class="counter-pct" data-target="18">0</span>%</span>
+              <span><b>East Africa</b> &middot; Kenya, Malawi</span>
+              <span class="amt">&pound;<span class="counter-amt" data-target="500">0</span> &middot; <span class="counter-pct" data-target="7">0</span>%</span>
             </div>
-            <div class="region-bar-track"><div class="region-bar-fill region-bar-fill--olive" data-target="18"></div></div>
+            <div class="region-bar-track"><div class="region-bar-fill region-bar-fill--olive" data-target="7"></div></div>
           </div>
-          <div class="region-bar fade-up delay-4" tabindex="0" data-marker-pos="12"
-            aria-label="Disaster relief and rapid response — 60 thousand pounds, 12% of donations">
+          <div class="region-bar fade-up delay-4" tabindex="0" data-marker-pos="7"
+            aria-label="Disaster relief and rapid response — 500 pounds, 7% of donations last year">
             <div class="region-bar-head">
               <span><b>Disaster relief &amp; rapid response</b></span>
-              <span class="amt">~£<span class="counter-amt" data-target="60">0</span>k · <span class="counter-pct" data-target="12">0</span>%</span>
+              <span class="amt">&pound;<span class="counter-amt" data-target="500">0</span> &middot; <span class="counter-pct" data-target="7">0</span>%</span>
             </div>
-            <div class="region-bar-track"><div class="region-bar-fill region-bar-fill--warm" data-target="12"></div></div>
+            <div class="region-bar-track"><div class="region-bar-fill region-bar-fill--warm" data-target="7"></div></div>
           </div>
         </div>
       </div>
 
       <p class="accounts-line fade-up delay-3">
         FIOH is a UK Registered Charity. Latest annual accounts and the official trustee list are public on the
-        <a href="https://register-of-charities.charitycommission.gov.uk/charity-search" target="_blank" rel="noopener noreferrer">Charity Commission register →</a>
+        <a href="https://register-of-charities.charitycommission.gov.uk/charity-search" target="_blank" rel="noopener noreferrer">Charity Commission register &rarr;</a>
       </p>
     </div>
   </section>
@@ -207,82 +214,90 @@
       <div class="fade-up case-heading-wrap">
         <div class="section-label page-hero-eyebrow">Case Studies</div>
         <h2 class="pillars-heading">Stories from the field</h2>
-        <p class="people-lede heading-lede-spaced">Three projects that capture how the network works in practice — partner-led from the start, modest in budget, and built to last.</p>
+        <p class="people-lede heading-lede-spaced">Three projects that capture how the network operates in practice &mdash; partner-led from the start, modest in budget, and built to last.</p>
       </div>
 
       <article class="case-study fade-up">
         <div class="case-image-wrap">
-          <img src="https://fiohnetwork.org/wp-content/uploads/2026/05/164037-scaled.jpg"
+          <img src="<?php echo esc_url( content_url( 'uploads/2026/03/Photo5-scaled.jpg' ) ); ?>"
                alt="Students at YLTW computer lab, Sierra Leone"
-               onerror="this.src='https://fiohnetwork.org/wp-content/uploads/2026/03/Photo4.jpeg'"/>
+               onerror="this.src='<?php echo esc_url( content_url( 'uploads/2026/03/Photo4.jpeg' ) ); ?>'"/>
           <div class="case-tag"><span>Sierra Leone</span><span class="year">2026</span></div>
         </div>
         <div class="case-body">
-          <h3>Computer Donation Project — Youth Leading The World</h3>
+          <h3>Computer Donation Project &mdash; Youth Leading The World</h3>
           <div class="case-block">
             <div class="case-block-label">The challenge</div>
-            <p>Students at YLTW Academy were preparing for higher education and the workforce with zero hands-on access to computers — a gap that quietly closed every door beyond their region.</p>
+            <p>Students at schools in Sierra Leone preparing to be active in the workforce had limited hands-on access to computers &mdash; a gap that quietly closed doors to future employment and livelihoods beyond their region.</p>
           </div>
           <div class="case-block">
-            <div class="case-block-label">What we did</div>
-            <p>FIOH supporters funded the shipping and setup of a refurbished computer suite, alongside a small training stipend for a local instructor. The room is now in daily use by three age groups.</p>
+            <div class="case-block-label">What we are doing</div>
+            <p>FIOH supporters funded the building and setup of new computer rooms in five primary and secondary schools across the Yonibana District, Sierra Leone. The rooms are in constant use, providing opportunities and skills to students.</p>
           </div>
           <div class="case-block">
             <div class="case-block-label">Outcome</div>
-            <p>Over 200 students per year are now gaining digital literacy. Two graduates have entered IT roles in Freetown — a route that simply didn't exist before.</p>
+            <p>Students are gaining digital literacy, opening up IT roles post-education &mdash; a route that simply didn't exist before.</p>
           </div>
           <blockquote class="case-quote">
-            "The kids' confidence changes the moment they sit at a keyboard. It is a different future opening up."
-            <cite>— Alphonsus Kamara, YLTW lead</cite>
+            &ldquo;Your partnership remains our primary source of hope as we finalise this initiative. We truly appreciate your encouragement, commitment, and everything you are doing for the success of the project.&rdquo;
+            <cite>&mdash; Alpha Mohamed Kargbo, YLTW</cite>
           </blockquote>
         </div>
       </article>
 
       <article class="case-study flip fade-up">
         <div class="case-image-wrap">
-          <img src="https://fiohnetwork.org/wp-content/uploads/2022/07/hearts-home-page.jpg"
-               alt="HEARTS Foundation cyclone relief, Andhra Pradesh"
-               onerror="this.src='https://fiohnetwork.org/wp-content/uploads/2026/03/image2-1-520x245.jpg'"/>
-          <div class="case-tag"><span>India</span><span class="year">2014</span></div>
+          <img src="<?php echo esc_url( content_url( 'uploads/2025/02/impressive-veg-patch-everything-grows-with-the-right-care-scaled.jpg' ) ); ?>"
+               alt="IAA vegetable garden, Cameroon"
+               onerror="this.src='<?php echo esc_url( content_url( 'uploads/2026/03/Photo4.jpeg' ) ); ?>'"/>
+          <div class="case-tag"><span>Cameroon</span><span class="year">2025</span></div>
         </div>
         <div class="case-body">
-          <h3>Cyclone Hudhud Disaster Relief — HEARTS Foundation</h3>
+          <h3>Clean Water for Internally Displaced Persons &mdash; IAA</h3>
           <div class="case-block">
             <div class="case-block-label">The challenge</div>
-            <p>Cyclone Hudhud devastated coastal Andhra Pradesh in October 2014, displacing tens of thousands. State response was slow to reach the rural fishing villages where HEARTS works.</p>
+            <p>Civil conflict has been raging in North West Cameroon for over a decade. Local people have been forced from their homes out of fear of violence.</p>
           </div>
           <div class="case-block">
             <div class="case-block-label">What we did</div>
-            <p>Within 72 hours, FIOH released emergency funds to HEARTS to deliver rice, drinking water, and tarpaulin shelter to 11 villages. A second phase funded school-uniform replacement so children could return to class.</p>
+            <p>During 2025 we supported their relocation and the acquisition of tools and equipment used in farming, helping them become self-sustainable and feed themselves. In 2026 FIOH aims to extend this provision with clean-water solutions via boreholes, replacing reliance on contaminated streams.</p>
           </div>
           <div class="case-block">
             <div class="case-block-label">Outcome</div>
-            <p>Over 1,400 families received first-week relief; 380 children returned to school within three weeks. The relationship now includes a standing rapid-response framework for future disasters.</p>
+            <p>127 people were involved in training and equipping for farming; 71% of those trained were women. With IAA we cultivated 120 gardens across 30 hectares &mdash; each garden generating around &pound;1,700 a year for the family while providing food and nutritional security. Health, wellbeing, and livelihood improved for over 1,000 people.</p>
           </div>
+          <blockquote class="case-quote">
+            &ldquo;I extend my sincere gratitude to FIOH for supporting me and my team in this incredible mission, which I have so much passion for and enjoy doing, while inspiring others in the same field.&rdquo;
+            <cite>&mdash; Dungrila Pascal Mbimenyuy, Team Leader</cite>
+          </blockquote>
         </div>
       </article>
 
       <article class="case-study fade-up">
         <div class="case-image-wrap">
-          <img src="https://fiohnetwork.org/wp-content/uploads/2015/11/PAKISTAN-FIOH-PAKISTAN-EARTHQUAKE-RELIEF.jpg"
-               alt="Pakistan earthquake relief operation"
-               onerror="this.src='https://fiohnetwork.org/wp-content/uploads/2016/01/multan7.jpg'"/>
-          <div class="case-tag"><span>Pakistan</span><span class="year">2005</span></div>
+          <img src="<?php echo esc_url( content_url( 'uploads/2026/03/IMG_20260203_083733-1-scaled.jpg' ) ); ?>"
+               alt="HEARTS Foundation children's home, Andhra Pradesh"
+               onerror="this.src='<?php echo esc_url( content_url( 'uploads/2022/07/hearts-home-page.jpg' ) ); ?>'"/>
+          <div class="case-tag"><span>India</span><span class="year">2026</span></div>
         </div>
         <div class="case-body">
-          <h3>Kashmir Earthquake Response — PVDP Pakistan</h3>
+          <h3>Supporting Street Children &mdash; HEARTS Foundation</h3>
           <div class="case-block">
             <div class="case-block-label">The challenge</div>
-            <p>The 2005 Kashmir earthquake killed over 80,000 people and left winter approaching for survivors in remote mountain villages. Cooked food and shelter were needed within days, not months.</p>
+            <p>Supporting children who have been orphaned and have no access to parental support to progress their education.</p>
           </div>
           <div class="case-block">
             <div class="case-block-label">What we did</div>
-            <p>FIOH's UK donors raised funds inside three weeks; PVDP's local team distributed cooking stoves, blankets, and food parcels to seven villages cut off by landslides. A follow-on grant supported reconstruction of a primary school and two water points.</p>
+            <p>Funding was provided to help HEARTS support young people &mdash; stationery, examination guides, study materials, and exam fees.</p>
           </div>
           <div class="case-block">
             <div class="case-block-label">Outcome</div>
-            <p>Lasting infrastructure — the rebuilt school and water points still serve the villages today, twenty years on. The earthquake response also seeded our ongoing partnership with PVDP across the Punjab.</p>
+            <p>Only one boy in this year's cohort needs to resit. All other students passed, with one achieving 93% marks. Students in the classes below were all promoted to their next class &mdash; advancing entire year groups towards better education and promising futures.</p>
           </div>
+          <blockquote class="case-quote">
+            &ldquo;Without your generous support, this children's home would not run. All students, staff and my family are always grateful to you.&rdquo;
+            <cite>&mdash; Mohan Rao Dasari, HEARTS Foundation</cite>
+          </blockquote>
         </div>
       </article>
     </div>
@@ -296,7 +311,7 @@
           <h3>Help us keep the network running.</h3>
           <p>Every pound you give continues a thirty-year tradition of partner-led, locally-rooted change.</p>
         </div>
-        <a href="<?php echo esc_url( home_url( '/#donate' ) ); ?>" class="cta-button">Donate Now →</a>
+        <a href="<?php echo esc_url( home_url( '/#donate' ) ); ?>" class="cta-button">Donate Now &rarr;</a>
       </div>
     </div>
   </section>

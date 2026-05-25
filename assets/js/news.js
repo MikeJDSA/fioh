@@ -24,6 +24,7 @@ const TOPIC_KEYWORDS = ['education','health','agriculture','water','climate','ge
 let allPosts = [];
 let activeCountry = 'all';
 let activeTopic   = null;
+let activeArchive = false;
 let displayedCount = 0;
 
 // ─── Fetch ────────────────────────────────────────────────────────
@@ -56,7 +57,10 @@ function detectTopic(post) {
 
 function detectArchived(post) {
   const terms = (post._embedded?.['wp:term'] || []).flat();
-  return terms.some(t => t.name?.toLowerCase() === 'archived');
+  return terms.some(t => {
+    const n = t.name?.toLowerCase();
+    return n === 'archive' || n === 'archived';
+  });
 }
 
 function stripHtml(html) {
@@ -129,7 +133,11 @@ function observeCards() {
 // ─── Filter logic ─────────────────────────────────────────────────
 function getFiltered() {
   return allPosts.filter(post => {
-    if (activeCountry === 'all' && post._archived) return false;
+    if (activeArchive) {
+      if (!post._archived) return false;
+    } else if (post._archived) {
+      return false;
+    }
     const countryOk = activeCountry === 'all' || (post._country?.filter === activeCountry);
     const topicOk   = !activeTopic  || (post._topic === activeTopic);
     return countryOk && topicOk;
@@ -169,7 +177,8 @@ function setFilter(type, value, btn) {
         b.classList.remove('active');
       }
     });
-  } else {
+    btn.classList.add('active');
+  } else if (type === 'topic') {
     const same  = activeTopic === value;
     activeTopic = same ? null : value;
     document.querySelectorAll('[data-filter]').forEach(b => {
@@ -178,10 +187,10 @@ function setFilter(type, value, btn) {
       }
     });
     if (!same) btn.classList.add('active');
-    renderGrid(true);
-    return;
+  } else if (type === 'archive') {
+    activeArchive = !activeArchive;
+    btn.classList.toggle('active', activeArchive);
   }
-  btn.classList.add('active');
   renderGrid(true);
 }
 
